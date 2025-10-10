@@ -13,6 +13,7 @@ public class UserController {
     @GetMapping("/{id}")
     public void getUserById(@PathVariable Long id) {
         System.out.println("its a controller class");
+        System.out.println("remote change");
     }
 }
 
