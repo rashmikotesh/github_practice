@@ -6,6 +6,7 @@ import org.springframework.stereotype.Service;
 public class UserService {
 
     public void getUserById(Long id) {
+
         System.out.println("its a service class only");
     }
 }
